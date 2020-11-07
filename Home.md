@@ -1,25 +1,32 @@
-### **Práctica 1: Web scraping**
+# **Práctica 1: Web scraping**
 
-**## Descripción**
+
+## **Descripción**
+
 Esta práctica se ha realizado bajo el contexto de la asignatura Tipología y ciclo de vida de los datos, perteneciente al Máster en Ciencia de Datos de la Universitat Oberta de Catalunya. En ella, se aplican técnicas de web scraping mediante el lenguaje de programación Python para extraer así datos de la web PlaneCrashInfo y generar un dataset.
 
-**## Miembros del equipo**
+## **Miembros del equipo**
+
 La actividad ha sido realizada por Juan Prieto Pena y Juan Alonso Franco Blanco.
 
+## **Ficheros del código fuente**
 
-**## Ficheros del código fuente**
 PreciosViviendaPorPais.py.ipynb
 
-**## Conjunto de datos**
-Extrae los precios de la vivienda de la página web del preciosmundi 
+## **Código fuente**
+
+Extrae los precios de la vivienda de la página web del preciosmundi.com 
 
 Para ejecutar el script es necesario instalar la siguientes bibliotecas:
 
 from bs4 import BeautifulSoup
 
 import requests
+
 import pandas as pd
+
 import numpy as np
+
 import time
 
 El script se debe ejecutar de la siguiente manera:
