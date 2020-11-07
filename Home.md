@@ -33,7 +33,7 @@ El script se debe ejecutar de la siguiente manera:
 
 python PreciosViviendaPorPais.py.ipynb
 
-Los registros se almacenan en un archivo de tipo CSV y contienen datos actuales del mes.
+Los registros se almacenan en un archivo de tipo CSV y contienen datos actuales del mes en curso.
 
 Actualmente solo extrae el precio promedio de las viviendas de todos los países del mundo.
 
