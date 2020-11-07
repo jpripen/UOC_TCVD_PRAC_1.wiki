@@ -31,7 +31,7 @@ import time
 
 El script se debe ejecutar de la siguiente manera:
 
-python PreciosViviendaPorPais.py.ipynb --startDate 09/10/2020 --endDate 09/11/2020
+python PreciosViviendaPorPais.py.ipynb
 
 Donde startDate es la fecha de inicio y endDate es la fecha de fin del intervalo de tiempo que se desea extraer. Los registros se almacenan en un archivo de tipo CSV.
 
