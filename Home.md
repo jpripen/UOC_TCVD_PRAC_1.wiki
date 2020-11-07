@@ -33,7 +33,7 @@ El script se debe ejecutar de la siguiente manera:
 
 python PreciosViviendaPorPais.py.ipynb
 
-Donde startDate es la fecha de inicio y endDate es la fecha de fin del intervalo de tiempo que se desea extraer. Los registros se almacenan en un archivo de tipo CSV.
+Los registros se almacenan en un archivo de tipo CSV y contienen datos actuales del mes.
 
 Actualmente solo extrae el precio promedio de las viviendas de todos los países del mundo.
 
