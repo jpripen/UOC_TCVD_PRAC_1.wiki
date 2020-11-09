@@ -11,7 +11,7 @@ La actividad ha sido realizada por Juan Prieto Pena y Juan Alonso Franco Blanco.
 
 ## **Ficheros del código fuente**
 
-PreciosViviendaPorPais.py.ipynb
+PreciosViviendaPorPais.py
 
 ## **Código fuente**
 
@@ -31,7 +31,7 @@ import time
 
 El script se debe ejecutar de la siguiente manera:
 
-python PreciosViviendaPorPais.py.ipynb
+python PreciosViviendaPorPais.py
 
 Los registros se almacenan en un archivo de tipo CSV y contienen datos actuales del mes en curso.
 
