@@ -1,5 +1,5 @@
 # **Práctica 1: Web scraping**
-## **Por Juan Alonso Franco Blanco y Juan Prieto Pena**
+## Por Juan Alonso Franco Blanco y Juan Prieto Pena
 
 ## **Descripción**
 
