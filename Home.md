@@ -1,6 +1,5 @@
 # **Práctica 1: Web scraping**
 
-
 ## **Descripción**
 
 Esta práctica se ha realizado para la asignatura Tipología y Ciclo de Vida de los Datos de la Universitat Oberta de Catalunya. En ella, se aplican técnicas de web scraping mediante el lenguaje de programación Python para extraer los datos de precios de vivienda la web preciosmundi.com y generar un dataset con ellos.
@@ -12,11 +11,11 @@ La actividad ha sido realizada por Juan Alonso Franco Blanco y Juan Prieto Pena.
 ## **Ficheros**
 
 * Readme: Este documento
-* Código fuente: PreciosViviendaPorPais.ipynb
 * TCVD_JAFB_JPP_PRAC1.pdf Memoria de la práctica
 * PreciosViviendaPorPais.csv Dataset
+* Carpeta "código fuente"
 
-## **Código fuente**
+## **Carpeta código fuente**
 
 Extrae los precios de la vivienda de la página web del preciosmundi.com 
 
