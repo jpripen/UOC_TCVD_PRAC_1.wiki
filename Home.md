@@ -3,15 +3,15 @@
 
 ## **Descripción**
 
-Esta práctica se ha realizado bajo el contexto de la asignatura Tipología y ciclo de vida de los datos, perteneciente al Máster en Ciencia de Datos de la Universitat Oberta de Catalunya. En ella, se aplican técnicas de web scraping mediante el lenguaje de programación Python para extraer así datos de la web PlaneCrashInfo y generar un dataset.
+Esta práctica se ha realizado para la asignatura Tipología y Ciclo de Vida de los Datos de la Universitat Oberta de Catalunya. En ella, se aplican técnicas de web scraping mediante el lenguaje de programación Python para extraer los datos de precios de vivienda la web preciosmundi.com y generar un dataset con ellos.
 
 ## **Miembros del equipo**
 
-La actividad ha sido realizada por Juan Prieto Pena y Juan Alonso Franco Blanco.
+La actividad ha sido realizada por Juan Alonso Franco Blanco y Juan Prieto Pena.
 
 ## **Ficheros del código fuente**
 
-PreciosViviendaPorPais.py
+PreciosViviendaPorPais.ipynb
 
 ## **Código fuente**
 
@@ -29,12 +29,10 @@ import numpy as np
 
 import time
 
-El script se debe ejecutar de la siguiente manera:
-
-python PreciosViviendaPorPais.py
+El script es un notebook que se ejecuta de manera interactiva.
 
 Los registros se almacenan en un archivo de tipo CSV y contienen datos actuales del mes en curso.
 
-Actualmente solo extrae el precio promedio de las viviendas de todos los países del mundo.
+El dataset extraido se almacena en PreciosViviendaPorPais.csv
 
 
